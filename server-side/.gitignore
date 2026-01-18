@@ -1,0 +1,14 @@
+venv/
+venv
+.env
+
+__pycache__
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+app.db
+
+flask_session/
